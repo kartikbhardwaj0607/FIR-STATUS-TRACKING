@@ -19,7 +19,7 @@ export const SocketProvider = ({ children }) => {
       return;
     }
 
-    const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000';
+    const SOCKET_URL = 'https://fir-status-tracking.onrender.com';
     const socket = io(SOCKET_URL, {
       auth: { token },
       transports: ['websocket', 'polling'],
